@@ -1,6 +1,6 @@
 {% set name = "cyipopt" %}
-{% set version = "1.7.0" %}
-{% set sha256 = "527eab917415af8808df05ab1899df12bde6e95e5c5d32644b59a69e18561471" %}
+{% set version = "1.8.0" %}
+{% set sha256 = "f2fcf056fe2e3986b7e54ac40e92b035262664de1ddbbbdbd7d217eff6f93b68" %}
 
 package:
   name: {{ name|lower }}
@@ -11,7 +11,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 2
+  number: 0
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   skip: true  # [python_impl == 'pypy']
 
