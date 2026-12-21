@@ -11,7 +11,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 0
+  number: 1
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   skip: true  # [python_impl == 'pypy']
 
@@ -23,7 +23,7 @@ requirements:
     - numpy >1.25                            # [build_platform != target_platform]
     - {{ compiler('c') }}
     - {{ stdlib("c") }}
-    - pkg-config
+    - pkgconf
   host:
     - cython >=0.29.37
     - ipopt >=3.13
